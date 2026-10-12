@@ -19,5 +19,5 @@ app.use("/clientes", clientesRoutes);
 
 const PORT = process.env.PORT || 3003;
 connectDB().then(() => {
-  app.listen(PORT, () => console.log(`🚀 ms-clientes en puerto ${PORT}`));
+  app.listen(PORT, () => console.log(`ms-clientes en puerto ${PORT}`));
 });
